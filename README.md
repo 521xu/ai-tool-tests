@@ -1,4 +1,3 @@
-# -ai-tool-tests
 # AI 工具与模型实测记录
 
 我是 King，专测 AI 工具、模型和 Agent，只发自己亲手试过的：
